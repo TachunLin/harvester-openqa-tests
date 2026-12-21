@@ -49,15 +49,17 @@ sub run {
 
     send_key "ret"; #Click enter on Bond Mode field
 
-    assert_screen "configure_network_150";
+    assert_screen "configure_network_1100";
 
     send_key "ret"; #Click enter use the IPv4 Method
+
+    send_key "ret"; #Click enter use Network type
 
     sleep 10;
 
     # Configure cluster network
 
-    assert_screen "configure_cluster_network_150";
+    assert_screen "configure_cluster_network_1100";
 
     send_key "ret"; #Click enter to input Pod CIDR
 

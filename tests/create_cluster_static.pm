@@ -69,6 +69,8 @@ sub run {
 
     send_key "ret"; # Use default empty mtu
 
+    send_key "ret"; # Click enter to next page
+
     sleep 10;
 
     # Configure cluster network

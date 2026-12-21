@@ -1,0 +1,50 @@
+{
+  "area": [
+    {
+      "xpos": 135,
+      "ypos": 61,
+      "width": 139,
+      "height": 20,
+      "type": "match"
+    },
+    {
+      "xpos": 133,
+      "ypos": 109,
+      "width": 118,
+      "height": 21,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 158,
+      "width": 145,
+      "height": 19,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 207,
+      "width": 76,
+      "height": 17,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 253,
+      "width": 91,
+      "height": 19,
+      "type": "match"
+    },
+    {
+      "xpos": 133,
+      "ypos": 302,
+      "width": 101,
+      "height": 20,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "configure_network_1100"
+  ]
+}

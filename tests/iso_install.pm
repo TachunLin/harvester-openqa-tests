@@ -44,15 +44,19 @@ sub run {
 
     # Page Confirm installation options
 
-    assert_screen "confirm_image_install_option_161";
+    assert_screen "confirm_image_install_option_1100";
 
     send_key "ret"; #Click "enter" to proceed to next screen
 
     # sleep 300;
 
-    assert_screen "image_mode_install_mode", 900;
+    assert_screen "image_mode_install_options";
 
     send_key "ret"; #Click "enter" to select create a new Harvester cluster 
+
+    assert_screen "choose_config_mode_1100", 900;
+
+    send_key "ret"; #Select Create New cluster
 
     # Page - Configure Network
     send_key "tab"; #Click tab in Management NIC field
@@ -61,21 +65,21 @@ sub run {
 
     send_key "ret"; #Click "enter" to select the Management NIC 
 
-
-
     send_key "ret"; #Click enter to select the VLAN ID
 
     send_key "ret"; #Click enter on Bond Mode field
 
-    assert_screen "configure_network_150";
+    assert_screen "configure_network_1100";
 
     send_key "ret"; #Click enter use the IPv4 Method
+
+    send_key "ret"; #Click enter use the Network type
 
     sleep 10;
 
     # Configure cluster network
 
-    assert_screen "configure_cluster_network_150";
+    assert_screen "configure_cluster_network_1100";
 
     send_key "ret"; #Click enter to input Pod CIDR
 

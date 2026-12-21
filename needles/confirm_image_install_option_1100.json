@@ -1,0 +1,36 @@
+{
+  "area": [
+    {
+      "xpos": 135,
+      "ypos": 112,
+      "width": 140,
+      "height": 17,
+      "type": "match"
+    },
+    {
+      "xpos": 135,
+      "ypos": 159,
+      "width": 170,
+      "height": 18,
+      "type": "match"
+    },
+    {
+      "xpos": 133,
+      "ypos": 207,
+      "width": 127,
+      "height": 18,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 62,
+      "width": 531,
+      "height": 20,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "confirm_image_install_option_1100"
+  ]
+}

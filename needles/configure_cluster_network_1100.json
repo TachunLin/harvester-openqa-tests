@@ -1,0 +1,36 @@
+{
+  "area": [
+    {
+      "xpos": 134,
+      "ypos": 62,
+      "width": 204,
+      "height": 20,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 110,
+      "width": 70,
+      "height": 20,
+      "type": "match"
+    },
+    {
+      "xpos": 134,
+      "ypos": 159,
+      "width": 101,
+      "height": 17,
+      "type": "match"
+    },
+    {
+      "xpos": 132,
+      "ypos": 206,
+      "width": 118,
+      "height": 18,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "configure_cluster_network_1100"
+  ]
+}

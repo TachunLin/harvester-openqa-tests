@@ -1,0 +1,22 @@
+{
+  "area": [
+    {
+      "xpos": 135,
+      "ypos": 63,
+      "width": 227,
+      "height": 18,
+      "type": "match"
+    },
+    {
+      "xpos": 135,
+      "ypos": 113,
+      "width": 172,
+      "height": 14,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "image_mode_install_options"
+  ]
+}
